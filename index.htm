@@ -1,0 +1,998 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=big5">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:新細明體;
+	panose-1:2 2 5 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"MS Gothic";
+	panose-1:2 11 6 9 7 2 5 8 2 4;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:"Segoe UI Symbol";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:"\@新細明體";
+	panose-1:2 1 6 1 0 1 1 1 1 1;}
+@font-face
+	{font-family:"\@MS Gothic";
+	panose-1:2 11 6 9 7 2 5 8 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 90.0pt 72.0pt 90.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!doctype html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;zh-Hant&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>&nbsp; &lt;meta charset=&quot;utf-8&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp; &lt;title&gt;<span lang=ZH-TW style='font-family:
+"新細明體",serif'>英語發音</span><span lang=ZH-TW> </span><span lang=ZH-TW
+style='font-family:"新細明體",serif'>×</span><span lang=ZH-TW> </span><span
+lang=ZH-TW style='font-family:"新細明體",serif'>中文選擇｜互動練習</span>&lt;/title&gt;</p>
+
+<p class=MsoNormal>&nbsp; &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width,initial-scale=1&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp; &lt;style&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; :root{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+--bg:#0f172a;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /* <span
+lang=ZH-TW style='font-family:"新細明體",serif'>深藍灰</span> */</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+--card:#111827;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /* <span lang=ZH-TW
+style='font-family:"新細明體",serif'>深卡片</span> */</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+--ink:#e5e7eb;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /* <span
+lang=ZH-TW style='font-family:"新細明體",serif'>文字</span> */</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+--muted:#9ca3af;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /* <span lang=ZH-TW
+style='font-family:"新細明體",serif'>次要文字</span> */</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+--accent:#22c55e;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /* <span lang=ZH-TW
+style='font-family:"新細明體",serif'>正確：綠</span> */</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+--danger:#ef4444;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /* <span lang=ZH-TW
+style='font-family:"新細明體",serif'>錯誤：紅</span> */</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+--brand:#60a5fa;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /* <span lang=ZH-TW
+style='font-family:"新細明體",serif'>主色：藍</span> */</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --chip:#1f2937;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; html,body{height:100%}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; body{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+margin:0;background:linear-gradient(160deg,#0b1222,#0f172a 40%,#0b1222);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,&quot;Segoe
+UI&quot;,Roboto,&quot;Noto Sans TC&quot;,&quot;PingFang TC&quot;,sans-serif;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+display:grid;place-items:center;padding:24px;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .app{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+width:min(960px,100%);background:rgba(17,24,39,.7);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; backdrop-filter: blur(8px);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; border:1px solid
+#1f2937;border-radius:16px;overflow:hidden;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; box-shadow:0 10px 40px
+rgba(0,0,0,.4)</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; header{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+display:flex;align-items:center;justify-content:space-between;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; padding:14px
+18px;background:rgba(2,6,23,.7);border-bottom:1px solid #1f2937</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.title{font-weight:700;letter-spacing:.5px}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.controls{display:flex;gap:8px;flex-wrap:wrap}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .btn{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; appearance:none;border:1px
+solid #334155;background:#0b1222;color:var(--ink);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; padding:10px
+14px;border-radius:10px;font-weight:600;cursor:pointer;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; transition:.18s
+transform,.18s background,.18s border-color;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.btn:hover{transform:translateY(-1px);background:#111827}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .btn:active{transform:translateY(0)}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.btn.primary{background:linear-gradient(180deg,#1e293b,#0b1222);border-color:#3b82f6}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .btn.ghost{background:transparent}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .btn.small{padding:8px
+10px;font-size:.9rem}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .pill{background:var(--chip);border:1px
+solid #263041;border-radius:999px;padding:6px
+10px;color:var(--muted);font-size:.9rem}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .body{padding:18px}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .card{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+background:rgba(2,6,23,.55);border:1px solid
+#1f2937;border-radius:14px;padding:18px;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .prompt{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+display:flex;align-items:center;gap:12px;flex-wrap:wrap</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .prompt .text{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+font-size:1.25rem;color:#cbd5e1</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; @media (max-width:640px){
+.options{grid-template-columns:1fr} }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .option{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; border:1px solid
+#263041;background:#0b1222;color:var(--ink);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+padding:14px;border-radius:12px;text-align:left;cursor:pointer;font-size:1.05rem;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; transition:.18s
+border-color,.18s background,.18s transform; position:relative;
+outline-offset:3px;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.option:hover{transform:translateY(-1px);background:#0f172a}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.option.correct{border-color:rgba(34,197,94,.7);box-shadow:0 0 0 2px
+rgba(34,197,94,.15) inset}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.option.wrong{border-color:rgba(239,68,68,.7);box-shadow:0 0 0 2px
+rgba(239,68,68,.15) inset}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.option[disabled]{opacity:.8;cursor:not-allowed}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.feedback{min-height:28px;margin-top:8px;color:var(--muted)}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.bar{height:10px;background:#0b1222;border:1px solid
+#1f2937;border-radius:999px;overflow:hidden}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .bar &gt;
+div{height:100%;width:0;background:linear-gradient(90deg,#22c55e,#3b82f6);transition:width
+.35s}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .score{color:#cbd5e1}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;
+.kbd{font-family:ui-monospace,Menlo,monospace;background:#111827;border:1px
+solid #263041;border-bottom-width:3px;padding:2px
+6px;border-radius:6px;font-size:.85rem;color:#9ca3af}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .muted{color:var(--muted)}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; footer{padding:14px 18px;border-top:1px
+solid
+#1f2937;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .notice{color:#94a3b8;font-size:.92rem}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .select{background:#0b1222;border:1px
+solid #334155;color:var(--ink);padding:8px 10px;border-radius:10px}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; .hidden{display:none}</p>
+
+<p class=MsoNormal>&nbsp; &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>&nbsp; &lt;main class=&quot;app&quot;
+role=&quot;application&quot; aria-label=&quot;<span lang=ZH-TW
+style='font-family:"新細明體",serif'>英語發音、中文選擇互動練習</span>&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; &lt;header&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;title&quot;&gt;<span lang=ZH-TW style='font-family:"新細明體",serif'>英語發音</span><span
+lang=ZH-TW> </span><span lang=ZH-TW style='font-family:"新細明體",serif'>×</span><span
+lang=ZH-TW> </span><span lang=ZH-TW style='font-family:"新細明體",serif'>中文選擇</span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;controls&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;button
+id=&quot;btnPlay&quot; class=&quot;btn primary&quot; aria-label=&quot;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>播放英文發音</span>(<span lang=ZH-TW
+style='font-family:"新細明體",serif'>空白鍵</span>)&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span
+lang=ZH-TW style='font-family:"MS Gothic"'>&#9654;</span>&#65039; <span lang=ZH-TW
+style='font-family:"新細明體",serif'>播放發音</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;button
+id=&quot;btnRepeat&quot; class=&quot;btn ghost&quot; aria-label=&quot;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>重播英文發音</span>(R<span lang=ZH-TW
+style='font-family:"新細明體",serif'>鍵</span>)&quot;&gt;<span style='font-family:
+"Cambria Math",serif'>&#10226;</span> <span lang=ZH-TW style='font-family:"新細明體",serif'>重播</span>&lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;button
+id=&quot;btnNext&quot; class=&quot;btn ghost&quot; aria-label=&quot;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>下一題</span>(N<span lang=ZH-TW
+style='font-family:"新細明體",serif'>鍵</span>)&quot;&gt;<span lang=ZH-TW
+style='font-family:"MS Gothic"'>&#10145;</span>&#65039; <span lang=ZH-TW style='font-family:
+"新細明體",serif'>下一題</span>&lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; &lt;/header&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; &lt;section class=&quot;body&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;pill&quot;&gt;<span lang=ZH-TW style='font-family:"新細明體",serif'>模式：英語朗讀</span><span
+lang=ZH-TW> </span><span lang=ZH-TW style='font-family:"新細明體",serif'>→</span><span
+lang=ZH-TW> </span><span lang=ZH-TW style='font-family:"新細明體",serif'>中文選擇</span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;label
+class=&quot;pill&quot; title=&quot;<span lang=ZH-TW style='font-family:"新細明體",serif'>調整語速</span>&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span
+lang=ZH-TW style='font-family:"新細明體",serif'>朗讀語速</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;input id=&quot;rate&quot; type=&quot;range&quot; min=&quot;0.6&quot;
+max=&quot;1.4&quot; step=&quot;0.1&quot; value=&quot;1&quot;
+style=&quot;vertical-align:middle;margin-left:8px&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;span id=&quot;rateVal&quot; class=&quot;muted&quot;&gt;1.0×&lt;/span&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/label&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;label
+class=&quot;pill&quot; title=&quot;<span lang=ZH-TW style='font-family:"新細明體",serif'>選擇英語腔調（若可用）</span>&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span
+lang=ZH-TW style='font-family:"新細明體",serif'>腔調</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;select id=&quot;voice&quot; class=&quot;select&quot;&gt;&lt;/select&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/label&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;card&quot; style=&quot;margin-top:16px&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;prompt&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;button id=&quot;btnSpeak&quot; class=&quot;btn small&quot;
+aria-label=&quot;<span lang=ZH-TW style='font-family:"新細明體",serif'>再播放一次英文</span>&quot;&gt;<span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#128266;</span>&lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;div class=&quot;text&quot; id=&quot;englishText&quot;
+aria-live=&quot;polite&quot;&gt;<span lang=ZH-TW style='font-family:"新細明體",serif'>（按「播放發音」開始）</span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+id=&quot;options&quot; class=&quot;options&quot; role=&quot;listbox&quot;
+aria-label=&quot;<span lang=ZH-TW style='font-family:"新細明體",serif'>中文選項</span>&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+id=&quot;feedback&quot; class=&quot;feedback&quot;
+aria-live=&quot;polite&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;div class=&quot;score&quot; id=&quot;score&quot;&gt;<span lang=ZH-TW
+style='font-family:"新細明體",serif'>分數：</span>0 / 0&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;div class=&quot;muted&quot;&gt;<span lang=ZH-TW style='font-family:"新細明體",serif'>鍵盤：</span>&lt;span
+class=&quot;kbd&quot;&gt;<span lang=ZH-TW style='font-family:"新細明體",serif'>空白</span>&lt;/span&gt;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>播放、</span>&lt;span
+class=&quot;kbd&quot;&gt;1<span lang=ZH-TW style='font-family:"新細明體",serif'>–</span>4&lt;/span&gt;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>作答、</span>&lt;span
+class=&quot;kbd&quot;&gt;N&lt;/span&gt;<span lang=ZH-TW style='font-family:
+"新細明體",serif'>下一題、</span>&lt;span class=&quot;kbd&quot;&gt;R&lt;/span&gt;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>重播</span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;div class=&quot;bar&quot; style=&quot;flex:1&quot; aria-label=&quot;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>進度條</span>&quot;&gt;&lt;div
+id=&quot;progress&quot;&gt;&lt;/div&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&lt;button id=&quot;btnRetry&quot; class=&quot;btn&quot; aria-label=&quot;<span
+lang=ZH-TW style='font-family:"新細明體",serif'>重玩</span>&quot;&gt;<span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#128257;</span> <span
+lang=ZH-TW style='font-family:"新細明體",serif'>重玩</span>&lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; &lt;footer&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;notice&quot; id=&quot;speechSupport&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div
+class=&quot;muted&quot;&gt;&copy; 2025 <span lang=ZH-TW style='font-family:"新細明體",serif'>你的教學頁面</span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; &lt;/footer&gt;</p>
+
+<p class=MsoNormal>&nbsp; &lt;/main&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp; &lt;script&gt;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // ====== <span lang=ZH-TW
+style='font-family:"新細明體",serif'>題庫（英文朗讀，中文選擇）</span>======</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // <span lang=ZH-TW style='font-family:
+"新細明體",serif'>你可以自行增加題目；每題：</span>{ en: '<span lang=ZH-TW style='font-family:
+"新細明體",serif'>英文</span>', zhCorrect: '<span lang=ZH-TW style='font-family:"新細明體",serif'>正確中文</span>',
+zhOptions: ['<span lang=ZH-TW style='font-family:"新細明體",serif'>其他中文干擾</span>']
+}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const QUESTION_BANK = [</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'apple', zhCorrect: '<span
+lang=ZH-TW style='font-family:"新細明體",serif'>蘋果</span>', zhOptions: ['<span
+lang=ZH-TW style='font-family:"新細明體",serif'>香蕉</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>葡萄</span>','<span lang=ZH-TW style='font-family:
+"新細明體",serif'>鳳梨</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'Where is the
+bathroom?', zhCorrect: '<span lang=ZH-TW style='font-family:"新細明體",serif'>洗手間在哪裡？</span>',
+zhOptions: ['<span lang=ZH-TW style='font-family:"新細明體",serif'>你好嗎？</span>','<span
+lang=ZH-TW style='font-family:"新細明體",serif'>這多少錢？</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>請快一點。</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'I would like a cup of
+coffee.', zhCorrect: '<span lang=ZH-TW style='font-family:"新細明體",serif'>我想要一杯咖啡。</span>',
+zhOptions: ['<span lang=ZH-TW style='font-family:"新細明體",serif'>我不喝咖啡。</span>','<span
+lang=ZH-TW style='font-family:"新細明體",serif'>我要坐靠窗。</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>請幫我叫計程車。</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'library', zhCorrect: '<span
+lang=ZH-TW style='font-family:"新細明體",serif'>圖書館</span>', zhOptions: ['<span
+lang=ZH-TW style='font-family:"新細明體",serif'>超市</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>餐廳</span>','<span lang=ZH-TW style='font-family:
+"新細明體",serif'>電影院</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'How much is it?',
+zhCorrect: '<span lang=ZH-TW style='font-family:"新細明體",serif'>這個多少錢？</span>',
+zhOptions: ['<span lang=ZH-TW style='font-family:"新細明體",serif'>你叫什麼名字？</span>','<span
+lang=ZH-TW style='font-family:"新細明體",serif'>今天幾號？</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>你從哪裡來？</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'train station',
+zhCorrect: '<span lang=ZH-TW style='font-family:"新細明體",serif'>火車站</span>',
+zhOptions: ['<span lang=ZH-TW style='font-family:"新細明體",serif'>機場</span>','<span
+lang=ZH-TW style='font-family:"新細明體",serif'>學校</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>郵局</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'I am allergic to
+peanuts.', zhCorrect: '<span lang=ZH-TW style='font-family:"新細明體",serif'>我對花生過敏。</span>',
+zhOptions: ['<span lang=ZH-TW style='font-family:"新細明體",serif'>我吃素。</span>','<span
+lang=ZH-TW style='font-family:"新細明體",serif'>我不喝酒。</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>我對乳製品過敏。</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; { en: 'Could you speak more
+slowly?', zhCorrect: '<span lang=ZH-TW style='font-family:"新細明體",serif'>你可以講慢一點嗎？</span>',
+zhOptions: ['<span lang=ZH-TW style='font-family:"新細明體",serif'>可以講大聲一點嗎？</span>','<span
+lang=ZH-TW style='font-family:"新細明體",serif'>你會說中文嗎？</span>','<span lang=ZH-TW
+style='font-family:"新細明體",serif'>我聽不懂。</span>'] },</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; ];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // ====== <span lang=ZH-TW
+style='font-family:"新細明體",serif'>狀態</span> ======</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; let questions = [];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; let index = 0, correct = 0, attempted =
+0;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const englishText =
+document.getElementById('englishText');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const optionsEl =
+document.getElementById('options');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const feedback =
+document.getElementById('feedback');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const scoreEl =
+document.getElementById('score');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const progress =
+document.getElementById('progress');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const btnNext =
+document.getElementById('btnNext');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const btnRetry =
+document.getElementById('btnRetry');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const btnPlay =
+document.getElementById('btnPlay');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const btnRepeat =
+document.getElementById('btnRepeat');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const btnSpeak =
+document.getElementById('btnSpeak');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const rate =
+document.getElementById('rate');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const rateVal =
+document.getElementById('rateVal');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const voiceSel =
+document.getElementById('voice');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const speechSupport =
+document.getElementById('speechSupport');</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // ====== <span lang=ZH-TW
+style='font-family:"新細明體",serif'>工具</span> ======</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const shuffle = (arr) =&gt;
+arr.map(v=&gt;[Math.random(),v]).sort((a,b)=&gt;a[0]-b[0]).map(v=&gt;v[1]);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; const clamp =
+(n,min,max)=&gt;Math.max(min,Math.min(max,n));</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // ====== <span lang=ZH-TW
+style='font-family:"新細明體",serif'>語音（</span>Web Speech API<span lang=ZH-TW
+style='font-family:"新細明體",serif'>）</span>======</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; let voices = [];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; let selectedVoice = null;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function populateVoices(){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; voices =
+window.speechSynthesis ?
+speechSynthesis.getVoices().filter(v=&gt;/^en/i.test(v.lang)) : [];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; voiceSel.innerHTML = '';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(voices.length){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+voices.forEach((v,i)=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const
+opt = document.createElement('option');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+opt.value = v.name; opt.textContent = `${v.name} (${v.lang})`;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+if(/(US|GB|AU|CA)/.test(v.lang)) opt.textContent += ' <span style='font-family:
+"Segoe UI Emoji",sans-serif'>&#11088;</span>';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+voiceSel.appendChild(opt);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; selectedVoice =
+voices[0];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } else {</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const opt =
+document.createElement('option');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; opt.textContent =
+'<span lang=ZH-TW style='font-family:"新細明體",serif'>（無可用英語語音）</span>';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+voiceSel.appendChild(opt);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; updateSpeechSupportNotice();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function speak(text){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(!('speechSynthesis' in
+window)) return;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const u = new
+SpeechSynthesisUtterance(text);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; u.rate =
+clamp(parseFloat(rate.value)||1, .6, 1.4);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(selectedVoice) u.voice =
+selectedVoice;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; u.lang = 'en-US';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; speechSynthesis.cancel(); // <span
+lang=ZH-TW style='font-family:"新細明體",serif'>先停止其他朗讀</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; speechSynthesis.speak(u);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function updateSpeechSupportNotice(){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(!('speechSynthesis' in
+window)){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+speechSupport.textContent = '<span style='font-family:"Segoe UI Symbol",sans-serif'>&#9888;</span>&#65039;
+<span lang=ZH-TW style='font-family:"新細明體",serif'>您的瀏覽器不支援語音朗讀（</span>Web
+Speech API<span lang=ZH-TW style='font-family:"新細明體",serif'>）。請改用</span>
+Chrome/Edge/Safari<span lang=ZH-TW style='font-family:"新細明體",serif'>，或手動點擊</span><span
+style='font-family:"Segoe UI Emoji",sans-serif'>&#128266;</span><span
+lang=ZH-TW style='font-family:"新細明體",serif'>查看英文文本自行朗讀。</span>';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } else {</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+speechSupport.textContent = '<span lang=ZH-TW style='font-family:"新細明體",serif'>提示：若沒聲音，請確認裝置未靜音，或更換腔調。</span>';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; if('speechSynthesis' in window){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; populateVoices();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // <span lang=ZH-TW
+style='font-family:"新細明體",serif'>某些瀏覽器語音會延遲載入</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+window.speechSynthesis.onvoiceschanged = populateVoices;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; } else {</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; updateSpeechSupportNotice();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; voiceSel.addEventListener('change',
+()=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const vname = voiceSel.value;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; selectedVoice =
+voices.find(v=&gt;v.name===vname) || null;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; rate.addEventListener('input', ()=&gt;
+rateVal.textContent = `${parseFloat(rate.value).toFixed(1)}×`);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // ====== <span lang=ZH-TW
+style='font-family:"新細明體",serif'>題目顯示</span> ======</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function buildQuestions(){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // <span lang=ZH-TW
+style='font-family:"新細明體",serif'>把正確答案和干擾項混合後洗牌</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; questions =
+shuffle(QUESTION_BANK.map(q=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const opts =
+shuffle([q.zhCorrect, ...q.zhOptions]).slice(0,4);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return { en:q.en,
+answer:q.zhCorrect, options:opts };</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }));</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; index = 0; correct = 0;
+attempted = 0;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; render();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function render(){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const q = questions[index];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; englishText.textContent = q ?
+q.en : '<span lang=ZH-TW style='font-family:"新細明體",serif'>已完成所有題目！</span>';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; optionsEl.innerHTML = '';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; feedback.textContent = '';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; scoreEl.textContent = `<span
+lang=ZH-TW style='font-family:"新細明體",serif'>分數：</span>${correct} /
+${attempted}`;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; progress.style.width =
+`${(index / questions.length) * 100}%`;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(!q){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; btnNext.disabled
+= true;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; q.options.forEach((optText,
+i)=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const btn =
+document.createElement('button');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; btn.className =
+'option';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+btn.setAttribute('role','option');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+btn.setAttribute('aria-label', `<span lang=ZH-TW style='font-family:"新細明體",serif'>選項</span>
+${i+1}: ${optText}`);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; btn.innerHTML =
+`&lt;span class=&quot;muted&quot;
+style=&quot;margin-right:8px&quot;&gt;${i+1}.&lt;/span&gt;${optText}`;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+btn.addEventListener('click', ()=&gt;choose(optText, btn));</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+optionsEl.appendChild(btn);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // <span lang=ZH-TW
+style='font-family:"新細明體",serif'>自動播音（避免行動瀏覽器限制，改由使用者按播放）</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function lockOptions(){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[...document.querySelectorAll('.option')].forEach(b=&gt;b.disabled = true);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function choose(optText, btnEl){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const q = questions[index];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(!q) return;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; attempted++;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const ok = optText ===
+q.answer;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(ok){ correct++;
+btnEl.classList.add('correct'); feedback.textContent = '<span style='font-family:
+"Segoe UI Emoji",sans-serif'>&#9989;</span> <span lang=ZH-TW style='font-family:"新細明體",serif'>答對了！</span>';
+}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; else {
+btnEl.classList.add('wrong'); feedback.textContent = `<span style='font-family:
+"Segoe UI Emoji",sans-serif'>&#10060;</span> <span lang=ZH-TW style='font-family:"新細明體",serif'>答錯了。正確答案：</span>${q.answer}`;
+}</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // <span lang=ZH-TW
+style='font-family:"新細明體",serif'>標示正確項</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[...document.querySelectorAll('.option')].forEach(b=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+if(b.textContent.includes(q.answer)) b.classList.add('correct');</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; lockOptions();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; scoreEl.textContent = `<span
+lang=ZH-TW style='font-family:"新細明體",serif'>分數：</span>${correct} /
+${attempted}`;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; progress.style.width =
+`${((index+1) / questions.length) * 100}%`;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; function next(){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(index &lt;
+questions.length - 1){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; index++;
+render();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } else {</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+englishText.textContent = `<span lang=ZH-TW style='font-family:"新細明體",serif'>完成！總分：</span>${correct}
+/ ${attempted}<span lang=ZH-TW style='font-family:"新細明體",serif'>（正確率</span>
+${(attempted?Math.round(correct/attempted*100):0)}%<span lang=ZH-TW
+style='font-family:"新細明體",serif'>）</span>`;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+optionsEl.innerHTML = '';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+feedback.textContent = '<span lang=ZH-TW style='font-family:"新細明體",serif'>按「重玩」可重新洗牌開始。</span>';</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // ====== <span lang=ZH-TW
+style='font-family:"新細明體",serif'>事件綁定</span> ======</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; btnPlay.addEventListener('click',
+()=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const q = questions[index];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(q){ speak(q.en); }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; btnRepeat.addEventListener('click',
+()=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const q = questions[index];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(q){ speak(q.en); }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; btnSpeak.addEventListener('click',
+()=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const q = questions[index];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(q){ speak(q.en); }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; btnNext.addEventListener('click', next);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; btnRetry.addEventListener('click',
+buildQuestions);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // <span lang=ZH-TW style='font-family:
+"新細明體",serif'>鍵盤快捷鍵</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; document.addEventListener('keydown',
+(e)=&gt;{</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const q = questions[index];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(e.code === 'Space'){
+e.preventDefault(); if(q) speak(q.en); }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(e.key === 'n' || e.key ===
+'N') next();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(e.key === 'r' || e.key ===
+'R'){ if(q) speak(q.en); }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // 1<span lang=ZH-TW
+style='font-family:"新細明體",serif'>–</span>4 <span lang=ZH-TW style='font-family:
+"新細明體",serif'>作答</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const num =
+parseInt(e.key,10);</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(num&gt;=1 &amp;&amp;
+num&lt;=4){</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const btn =
+optionsEl.children[num-1];</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if(btn &amp;&amp;
+!btn.disabled) btn.click();</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; // <span lang=ZH-TW style='font-family:
+"新細明體",serif'>初始化</span></p>
+
+<p class=MsoNormal>&nbsp;&nbsp;&nbsp; buildQuestions();</p>
+
+<p class=MsoNormal>&nbsp; &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
